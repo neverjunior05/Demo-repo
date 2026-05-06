@@ -1,2 +1,2 @@
 # Demo
-This is a demo for repo creation
+This is a demo for repository creation!
